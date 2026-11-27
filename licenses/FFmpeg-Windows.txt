@@ -1,0 +1,39 @@
+AudioBox Windows FFmpeg
+
+AudioBox runs Windows FFmpeg 9.1 as a separate process. AudioBox.exe
+contains a compressed copy of ffmpeg.exe and extracts it to a private
+temporary directory when conversion starts.
+
+FFmpeg copyright (c) the FFmpeg developers. The shipped configuration
+uses LGPL version 2.1 or later. See FFmpeg-LGPL-2.1.txt.
+LAME 3.100, used for MP3 encoding, is licensed under the GNU Library
+General Public License; see LAME-COPYING.txt and the source headers.
+The build also uses the MinGW-w64 and GCC runtime libraries. See
+MinGW-w64-runtime.txt, GCC-Runtime-Exception.txt and GPL-3.0.txt.
+
+The release includes AudioBox-FFmpeg-Windows-Source.zip on the same page
+as the Windows downloads. It contains the exact FFmpeg and LAME source
+archives and the build scripts, with no changes to those source trees.
+The build scripts pin w64devkit 2.11.0 for Windows x64.
+
+Rebuild on Windows x64 with PowerShell 7.2 or newer. Extract the source
+ZIP, then run this command from its root directory:
+
+    pwsh -File scripts/Prepare-NativeFfmpeg.ps1
+
+The command verifies source SHA-256 digests, downloads the pinned
+compiler if needed and prints the built ffmpeg.exe path and its hash.
+The source ZIP already supplies both program source archives. Set
+AUDIOBOX_NATIVE_WORK to a writable path without spaces or non-ASCII
+characters if the Windows temporary directory has either.
+
+FFmpeg source: https://github.com/FFmpeg/FFmpeg/tree/n9.1
+FFmpeg archive SHA-256:
+0ac7c9b9806b58eda00a528dcba316a2f33d291d949438900efa811d04b051bd
+
+LAME source: https://lame.sourceforge.io/
+LAME archive SHA-256:
+ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e
+
+For the FFmpeg binary SHA-256 in a specific build, see the release
+manifest. GitHub downloads: https://github.com/chen73-maker/AudioBox/releases

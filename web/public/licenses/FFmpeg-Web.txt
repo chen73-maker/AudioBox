@@ -1,0 +1,21 @@
+AudioBox Web – third-party notices
+
+The browser performs conversion with @ffmpeg/core 0.12.10 (single-thread)
+and the @ffmpeg/ffmpeg 0.12.15 MIT-licensed JavaScript wrapper.
+The core contains FFmpeg n5.1.4 and components linked by the upstream build.
+The core is distributed under GPL-2.0-or-later. See GPL-2.0.txt.
+
+FFmpeg copyright (c) the FFmpeg developers.
+https://ffmpeg.org/
+https://github.com/FFmpeg/FFmpeg/tree/n5.1.4
+https://www.npmjs.com/package/@ffmpeg/core/v/0.12.10
+
+Corresponding sources and build instructions from the upstream release:
+https://github.com/ffmpegwasm/ffmpeg.wasm/tree/c3a763857c5e615ae8674715ad5e4f63ff469e9d
+https://github.com/ffmpegwasm/ffmpeg.wasm/blob/c3a763857c5e615ae8674715ad5e4f63ff469e9d/Dockerfile
+The Dockerfile identifies the source references for x264, x265, libvpx,
+LAME, libogg, Theora, Opus, Vorbis, zlib, libwebp, FreeType, FriBidi,
+HarfBuzz, libass and zimg, and the build directory contains their scripts.
+
+React and React DOM are MIT-licensed. See React-MIT.txt.
+The ffmpeg.wasm wrapper license is in ffmpeg-wasm-MIT.txt.

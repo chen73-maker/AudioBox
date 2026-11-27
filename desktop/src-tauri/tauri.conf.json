@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "AudioBox",
+  "mainBinaryName": "AudioBox",
+  "version": "1.1.0",
+  "identifier": "app.audiobox.converter",
+  "build": {
+    "frontendDist": "../../builds/desktop-ui"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "AudioBox 音匣",
+        "width": 700,
+        "height": 650,
+        "minWidth": 350,
+        "minHeight": 475,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "useLocalToolsDir": true,
+    "icon": ["../../web/public/audiobox.ico"],
+    "resources": {
+      "../../LICENSE": "LICENSE",
+      "../../THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+      "../../licenses/": "licenses/"
+    },
+    "windows": {
+      "webviewInstallMode": { "type": "offlineInstaller" },
+      "nsis": {
+        "installMode": "currentUser",
+        "compression": "zlib",
+        "languages": ["SimpChinese"]
+      }
+    }
+  }
+}
